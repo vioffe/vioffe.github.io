@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vadim Ioffe</title>
+  <meta name="description" content="From investment bank trading to payments to onchain finance. Writing about how market infrastructure is being rebuilt.">
+  <meta property="og:title" content="Vadim Ioffe">
+  <meta property="og:type" content="profile">
+  <meta property="og:description" content="From investment bank trading to payments to onchain finance. Writing about how market infrastructure is being rebuilt.">
+  <meta name="twitter:card" content="summary">
+  <meta property="og:url" content="https://vioffe.com/">
+  <link rel="canonical" href="https://vioffe.com/">
+  <meta name="theme-color" content="#1F2A2E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F7F6F2;
+      --ink: #1F2A2E;
+      --muted: #6B7275;
+      --rule: #1F2A2E;
+      --accent: #1F7A8C;
+      --sans: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14191B;
+        --ink: #E8ECEC;
+        --muted: #8F989B;
+        --rule: #E8ECEC;
+        --accent: #4FB3C6;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--bg); color: var(--ink); }
+    body {
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      padding: 44px 24px 64px;
+    }
+    main { max-width: 560px; margin: 0 auto; }
+
+    header { display: flex; align-items: center; gap: 14px; }
+    .avatar {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: var(--ink); color: var(--bg);
+      display: grid; place-items: center;
+      font: 700 15px/1 var(--sans); letter-spacing: .02em;
+      flex: none;
+    }
+    h1 { margin: 0; font-size: 32px; font-weight: 700; letter-spacing: -.02em; }
+    .role { margin: 22px 0 6px; font-size: 20px; font-weight: 500; }
+    .tagline { margin: 0; font-size: 16px; color: var(--muted); line-height: 1.5; }
+    .tagline a { color: var(--ink); border-bottom-color: var(--muted); }
+
+    .section { margin-top: 44px; }
+    .section-title {
+      font: 400 12px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase;
+      color: var(--muted);
+      padding-bottom: 14px; border-bottom: 2px solid var(--rule);
+      display: flex; align-items: center; gap: 8px;
+    }
+    .section-title::before {
+      content: ""; width: 7px; height: 7px; background: var(--accent); border-radius: 1px;
+    }
+    dl { margin: 10px 0 0; display: grid; grid-template-columns: 96px 1fr; }
+    dt, dd { padding: 10px 0; margin: 0; }
+    dt {
+      font: 400 11px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase;
+      color: var(--muted); align-self: center;
+    }
+    dd { font-size: 16px; font-weight: 500; }
+    a { color: inherit; text-decoration: none; border-bottom: 1px solid transparent; transition: border-color .15s, color .15s; }
+    a:hover, a:focus-visible { color: var(--accent); border-bottom-color: var(--accent); outline: none; }
+
+    .bar { margin-top: 44px; width: 40px; height: 6px; background: var(--accent); }
+
+    @media (max-width: 420px) {
+      body { padding-top: 32px; }
+      h1 { font-size: 27px; }
+      dl { grid-template-columns: 84px 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="avatar" aria-hidden="true">VI</div>
+      <h1>Vadim Ioffe</h1>
+    </header>
+
+    <p class="role">Product Lead, Financial Infrastructure</p>
+    <p class="tagline">From investment bank trading to payments to onchain finance, now at <a href="https://www.crymbo.com/">CRYMBO</a>. Writing about how market infrastructure is being rebuilt.</p>
+
+    <section class="section" aria-labelledby="writing">
+      <div class="section-title" id="writing">Writing</div>
+      <dl>
+        <dt>Blog</dt>
+        <dd><a href="https://vioffe.substack.com/" rel="me">vioffe.substack.com</a></dd>
+        <dt>Telegram</dt>
+        <dd><a href="https://t.me/pragmatic_intel" rel="me">@pragmatic_intel</a></dd>
+        <dt>X</dt>
+        <dd><a href="https://x.com/vioffe" rel="me">@vioffe</a></dd>
+      </dl>
+    </section>
+
+    <section class="section" aria-labelledby="contact">
+      <div class="section-title" id="contact">Get in touch</div>
+      <dl>
+        <dt>Email</dt>
+        <dd><a href="mailto:info@vioffe.com">info@vioffe.com</a></dd>
+        <dt>LinkedIn</dt>
+        <dd><a href="https://www.linkedin.com/in/vioffe/" rel="me">linkedin.com/in/vioffe</a></dd>
+        <!-- GitHub: add when ready
+        <dt>GitHub</dt>
+        <dd><a href="https://github.com/HANDLE" rel="me">github.com/HANDLE</a></dd>
+        -->
+      </dl>
+    </section>
+
+    <div class="bar" aria-hidden="true"></div>
+  </main>
+</body>
+</html>
